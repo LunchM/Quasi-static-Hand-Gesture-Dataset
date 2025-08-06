@@ -1,0 +1,42 @@
+Chalearn LAP ConGD DATABASE RELEASE AGREEMENT
+Introduction
+Chalearn LAP ConGD database is used for scientific research of gesture recognition. It is collected by Institute of Automation, Chinese Academy of Sciences (CASIA). Anyone or group is allowed to use this database free of charge.
+
+Rules
+1. Redistribution: Without prior approval from CASIA,Chalearn LAP ConGD database, either entirely or partly, should not be further distributed, published, copied, or disseminated in any way or form, no matter for profitable use or not, including further distribution to a different department or organization in the same system.
+
+2. Modification: Without prior approval from CASIA,Chalearn LAP ConGD database, either entirely or partly, is not allowed to be modified.
+
+3. Commercial Use: Without prior approval from CASIA,Chalearn LAP ConGD database either entirely or partly, is not allowed for commercial use.
+
+4. Publication requirements: In no case should the videos be used in a way that could possibly cause embarrassment or mental anguish to all the subjects.
+
+5. Acknowledgement to Chalearn (http://gesture.chalearn.org/) who provide the CGD dataset. Our datasets are derived form the CGD dataset.
+
+6. To use both datasets please cite:
+Jun Wan, Yibing Zhao, Shuai Zhou, Isabelle Guyon, Sergio Escalera and Stan Z. Li, "ChaLearn Looking at People RGB-D Isolated and Continuous Datasets for Gesture Recognition", CVPR workshop, 2016
+
+7. Publication to CASIA: Authors of all reports and papers that use Chalearn LAP ConGD database are kindly requested to send copies of these publications to the following address: 
+Jun Wan    
+Room 1411, Intelligent Building, Institute of Automation
+Chinese Academy of Sciences,95 Zhongguancun Donglu, Beijing 100190, China
+or to send the electronic copy to jun.wan@ia.ac.cn
+
+8. Indemnification: All persons using the database agree to indemnify, defend and hold harmless CASIA and its officers, employees and agents, individually and collectively, from any and all losses, expenses, damages. If any, users shall pay all damages, claims, judgments or expenses caused by misuse of Chalearn LAP ConGD database.
+
+Note: Signatory must have the legal authority to sign licensing agreements on behalf of the Licensee with CASIA. Licensees legal staff should review the terms and conditions of this agreement and execute it. Agreements signed by individuals without this authority are not valid and will be discarded.
+
+NAME and TITLE (In capitals)
+
+SIGNATURE and DATE
+
+ORGANIZATION
+
+ADDRESS
+
+EMAIL
+
+TELEPHONE
+
+*The table can be filled in English or Chinese.
+*Please scan the agreement and email to jun.wan@ia.ac.cn.
